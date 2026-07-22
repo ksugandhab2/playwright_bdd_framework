@@ -1,2 +1,2 @@
-# playwright_bdd_framework
-bdd framwork practice
+# playwright_ts_framework
+TypeScript framwork practice
